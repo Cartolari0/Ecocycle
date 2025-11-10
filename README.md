@@ -1,4 +1,4 @@
-# 🌱 EcoCycle  
+# 🌱 Ecocycle  
 **Plataforma web sustentável para compra, avaliação e revenda de produtos usados.**
 
 ---
@@ -6,7 +6,7 @@
 ## 📘 Sobre o projeto  
 O **EcoCycle** é uma aplicação web desenvolvida como **projeto integrador do curso Técnico em Desenvolvimento de Sistemas (SENAI – Jorge Mahfuz)**.  
 
-A proposta tem como missão **unir tecnologia e sustentabilidade**, oferecendo uma plataforma digital onde os usuários podem **vender produtos usados**, que são **avaliados pela equipe da EcoCycle**, **comprados e revendidos** dentro do site.  
+A proposta tem como missão **unir tecnologia e sustentabilidade**, oferecendo uma plataforma digital onde os usuários podem **vender produtos usados**, que são **avaliados pela equipe da Ecocycle**, **comprados e revendidos** dentro do site.  
 
 Dessa forma, o Ecocycle contribui para a **redução do descarte de bens em bom estado**, incentiva a **economia circular** e **promove o consumo consciente**, reduzindo o impacto ambiental causado pelo consumo excessivo e o descarte inadequado.
 
