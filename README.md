@@ -4,7 +4,7 @@
 ---
 
 ## 📘 Sobre o projeto  
-O **EcoCycle** é uma aplicação web desenvolvida como **projeto integrador do curso Técnico em Desenvolvimento de Sistemas (SENAI – Jorge Mahfuz)**.  
+O **Ecocycle** é uma aplicação web desenvolvida como **projeto integrador do curso Técnico em Desenvolvimento de Sistemas (SENAI – Jorge Mahfuz)**.  
 
 A proposta tem como missão **unir tecnologia e sustentabilidade**, oferecendo uma plataforma digital onde os usuários podem **vender produtos usados**, que são **avaliados pela equipe da Ecocycle**, **comprados e revendidos** dentro do site.  
 
